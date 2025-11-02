@@ -7,12 +7,13 @@ We live in an ocean of illegal addresses dotted with islands of legal
 addresses.  Let's explore every grain of sand on our islands.
 
 #### Links
-The project's home page:  https://github.com/marknelsonengineer-sp23/sre_lab4_memscan  (hosted by GitHub)
+The project's git repository is at:  https://github.com/marknelsonengineer/memscan2
 
-The source code is documented at:  https://www2.hawaii.edu/~marknels/sre/memscan  (hosted by The University of Hawaiʻi at Mānoa)
+The source code is documented at:  https://mark.nelson.engineer/srcdoc/memscan2/
+
 
 # Memscan 2
-Memscan 1 is an assignment for my Software Reverse Engineering class.
+[Memscan 1](https://mark.nelson.engineer/srcdoc/memscan1/) is an assignment for my Software Reverse Engineering class.
 Memscan 2 is my own project designed to explore the details of modern
 memory management in Linux.  Memscan 2 has _**a lot**_ more options than
 earlier versions (see [Usage](USAGE.md) and [Key](KEY.md)).

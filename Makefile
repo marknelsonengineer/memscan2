@@ -58,7 +58,6 @@ doc: $(TARGET)
 	doxygen .doxygen/Doxyfile
 
 publish: doc
-	#rsync --recursive --checksum --delete --compress --stats --chmod=o+r,Do+x .doxygen/docs/html/ marknels@uhunix.hawaii.edu:~/public_html/sre/memscan2
 	/usr/bin/rsync --verbose -e 'ssh -p 14590 -i ~/.ssh/id_www' --checksum --recursive --chmod=g-w,o-rwx --delete --force --mkpath --stats --progress /home/mark/src/memscan2/.doxygen/docs/html/ www-data@192.168.1.121:/var/www/html/srcdoc/memscan2/
 
 test: $(OBJ)
